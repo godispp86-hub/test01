@@ -4,6 +4,9 @@
 
     python scripts/query.py "SELECT * FROM warehouse.dim_product LIMIT 5"
     python scripts/query.py queries/q1_revenue_by_category_month.sql
+
+สร้างโมเดล dbt ก่อน query:
+    dbt run --profiles-dir ref --select stg_suppliers
 """
 import sys
 from pathlib import Path

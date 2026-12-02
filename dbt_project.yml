@@ -8,10 +8,10 @@ test-paths: ["tests"]
 snapshot-paths: ["snapshots"]
 analysis-paths: ["analyses"]
 models:
-northwind_dw:
-staging:
-+schema: staging
-+materialized: view
-warehouse:
-+schema: warehouse
-+materialized: table
+  northwind_dw:
+    staging:
+      +schema: staging
+      +materialized: view
+    warehouse:
+      +schema: warehouse
+      +materialized: table
