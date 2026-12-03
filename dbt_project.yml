@@ -10,7 +10,7 @@ analysis-paths: ["analyses"]
 models:
   northwind_dw:
     staging:
-      +schema: staging
+      +schema: main_staging
       +materialized: view
     warehouse:
       +schema: warehouse

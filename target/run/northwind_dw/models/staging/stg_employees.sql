@@ -1,6 +1,6 @@
 
   
-  create view "northwind"."staging"."stg_employees__dbt_tmp" as (
+  create view "northwind"."main_staging"."stg_employees__dbt_tmp" as (
     select
     id as employee_id,
     company,

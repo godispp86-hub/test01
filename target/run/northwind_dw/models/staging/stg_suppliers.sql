@@ -1,6 +1,6 @@
 
   
-  create view "northwind"."staging"."stg_suppliers__dbt_tmp" as (
+  create view "northwind"."main_staging"."stg_suppliers__dbt_tmp" as (
     select
     id as supplier_id,
     company as supplier_company,

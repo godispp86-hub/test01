@@ -8,3 +8,8 @@ sources:
       - name: employees
       - name: shippers
       - name: suppliers
+      - name: products
+      - name: orders
+      - name: order_details
+      - name: legacy_orders
+      - name: legacy_order_details
